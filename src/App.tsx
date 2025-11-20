@@ -7,6 +7,10 @@ import { Dashboard } from '@/pages/Dashboard'
 import { ActiveMonitoring } from '@/pages/ActiveMonitoring'
 import { DigitalIdentity } from '@/pages/DigitalIdentity'
 import { SafetyNetwork } from '@/pages/SafetyNetwork'
+import { Landing } from '@/pages/Landing'
+import { Login } from '@/pages/Login'
+import { Register } from '@/pages/Register'
+import { ProtectedRoute } from '@/components/auth/ProtectedRoute'
 import { Settings } from '@/pages/Settings'
 import { VoiceTrigger } from '@/pages/VoiceTrigger'
 import { Assistant } from '@/pages/Assistant'
@@ -25,19 +29,21 @@ function App() {
       <Router>
         <AnimatePresence mode="wait">
           <Routes>
-            <Route path="/" element={<Navigate to="/dashboard" replace />} />
-            <Route path="/dashboard" element={<Dashboard />} />
-            <Route path="/journey-selection" element={<JourneySelection />} />
-            <Route path="/start-journey" element={<StartJourney />} />
-            <Route path="/join-journey" element={<JoinJourney />} />
-            <Route path="/active-monitoring" element={<ActiveMonitoring />} />
+            <Route path="/" element={<Landing />} />
+            <Route path="/login" element={<Login />} />
+            <Route path="/register" element={<Register />} />
+            <Route path="/dashboard" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />
+            <Route path="/journey-selection" element={<ProtectedRoute><JourneySelection /></ProtectedRoute>} />
+            <Route path="/start-journey" element={<ProtectedRoute><StartJourney /></ProtectedRoute>} />
+            <Route path="/join-journey" element={<ProtectedRoute><JoinJourney /></ProtectedRoute>} />
+            <Route path="/active-monitoring" element={<ProtectedRoute><ActiveMonitoring /></ProtectedRoute>} />
             <Route path="/journeys" element={<Navigate to="/journey-selection" replace />} />
-            <Route path="/digital-id" element={<DigitalIdentity />} />
-            <Route path="/contacts" element={<SafetyNetwork />} />
-            <Route path="/settings" element={<Settings />} />
-            <Route path="/voice-trigger" element={<VoiceTrigger />} />
-            <Route path="/assistant" element={<Assistant />} />
-            <Route path="/driver-dashboard" element={<DriverDashboard />} />
+            <Route path="/digital-id" element={<ProtectedRoute><DigitalIdentity /></ProtectedRoute>} />
+            <Route path="/contacts" element={<ProtectedRoute><SafetyNetwork /></ProtectedRoute>} />
+            <Route path="/settings" element={<ProtectedRoute><Settings /></ProtectedRoute>} />
+            <Route path="/voice-trigger" element={<ProtectedRoute><VoiceTrigger /></ProtectedRoute>} />
+            <Route path="/assistant" element={<ProtectedRoute><Assistant /></ProtectedRoute>} />
+            <Route path="/driver-dashboard" element={<ProtectedRoute><DriverDashboard /></ProtectedRoute>} />
             <Route path="/help" element={<Help />} />
           </Routes>
         </AnimatePresence>

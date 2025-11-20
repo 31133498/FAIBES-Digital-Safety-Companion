@@ -1,0 +1,26 @@
+{
+  "name": "FAIBES - Safety Companion",
+  "short_name": "FAIBES",
+  "description": "Your intelligent safety ecosystem for journey monitoring and emergency alerts",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F9FC",
+  "theme_color": "#0D253F",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "permissions": [
+    "microphone",
+    "geolocation",
+    "notifications"
+  ]
+}

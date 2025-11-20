@@ -28,7 +28,7 @@ export function FeaturesSection() {
     <section className="flex flex-col gap-10 px-4 py-16 sm:py-20" id="features">
       <div className="flex flex-col gap-4 max-w-2xl mx-auto text-center">
         <motion.h2 
-          className="text-3xl font-bold leading-tight tracking-tight md:text-4xl text-text-light dark:text-text-dark"
+          className="text-3xl font-bold leading-tight tracking-tight md:text-4xl text-gray-900 dark:text-white"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-100px' }}
@@ -38,7 +38,7 @@ export function FeaturesSection() {
         </motion.h2>
         
         <motion.p 
-          className="text-base font-normal leading-relaxed text-text-subtle-light dark:text-text-subtle-dark"
+          className="text-base font-normal leading-relaxed text-gray-600 dark:text-gray-300"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-100px' }}

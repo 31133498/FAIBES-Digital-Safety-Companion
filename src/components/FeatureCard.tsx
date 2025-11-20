@@ -32,10 +32,10 @@ export function FeatureCard({ icon, title, description, index }: FeatureCardProp
         </motion.div>
         
         <div className="flex flex-col gap-2">
-          <h3 className="text-lg font-bold leading-tight text-text-light dark:text-text-dark">
+          <h3 className="text-lg font-bold leading-tight text-gray-900 dark:text-white">
             {title}
           </h3>
-          <p className="text-sm font-normal leading-relaxed text-text-subtle-light dark:text-text-subtle-dark">
+          <p className="text-sm font-normal leading-relaxed text-gray-600 dark:text-gray-300">
             {description}
           </p>
         </div>

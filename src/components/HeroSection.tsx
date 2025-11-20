@@ -13,7 +13,7 @@ export function HeroSection() {
       <div className="flex flex-col items-center gap-8">
         <div className="flex flex-col gap-4 text-center items-center">
           <motion.h1 
-            className="text-4xl font-black leading-tight tracking-tighter md:text-6xl text-text-light dark:text-text-dark max-w-2xl"
+            className="text-4xl font-black leading-tight tracking-tighter md:text-6xl text-gray-900 dark:text-white max-w-2xl"
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
@@ -22,7 +22,7 @@ export function HeroSection() {
           </motion.h1>
           
           <motion.h2 
-            className="text-lg font-normal leading-normal text-text-subtle-light dark:text-text-subtle-dark max-w-lg"
+            className="text-lg font-normal leading-normal text-gray-600 dark:text-gray-300 max-w-lg"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}

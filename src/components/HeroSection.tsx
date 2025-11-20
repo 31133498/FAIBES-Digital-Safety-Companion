@@ -1,10 +1,13 @@
 import { motion } from 'framer-motion'
-import { Button } from '@/components/ui/Button'
+import { useNavigate } from 'react-router-dom'
+import { Button } from './ui/Button'
 
 /**
  * Hero section with staggered animations and compelling copy
  */
 export function HeroSection() {
+  const navigate = useNavigate()
+  
   return (
     <section className="text-center px-4 py-20 sm:py-24 md:py-32">
       <div className="flex flex-col items-center gap-8">
@@ -34,10 +37,20 @@ export function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.6 }}
         >
-          <Button variant="primary" size="lg" className="flex-1">
+          <Button 
+            variant="primary" 
+            size="lg" 
+            className="flex-1"
+            onClick={() => navigate('/register')}
+          >
             Create Account
           </Button>
-          <Button variant="secondary" size="lg" className="flex-1">
+          <Button 
+            variant="secondary" 
+            size="lg" 
+            className="flex-1"
+            onClick={() => navigate('/login')}
+          >
             Sign In
           </Button>
         </motion.div>

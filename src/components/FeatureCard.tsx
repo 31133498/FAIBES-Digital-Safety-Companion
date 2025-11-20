@@ -1,8 +1,8 @@
 import { motion } from 'framer-motion'
-import { Card } from '@/components/ui/Card'
-import { Icon } from '@/components/ui/Icon'
-import type { Feature } from '@/types'
-import { getStaggerDelay } from '@/lib/utils'
+import { Card } from './ui/Card'
+import { Icon } from './ui/Icon'
+import type { Feature } from '../types'
+import { getStaggerDelay } from '../lib/utils'
 
 interface FeatureCardProps extends Feature {
   index: number

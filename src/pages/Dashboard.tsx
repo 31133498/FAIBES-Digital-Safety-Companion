@@ -1,14 +1,14 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { useNavigate } from 'react-router-dom'
-import { PageLayout } from '@/components/layout/PageLayout'
-import { UserCard } from '@/components/dashboard/UserCard'
-import { QuickActionCard } from '@/components/dashboard/QuickActionCard'
-import { JourneyItem } from '@/components/dashboard/JourneyItem'
-import { ActiveJourneyStatus } from '@/components/monitoring/ActiveJourneyStatus'
-import { FloatingEmergencyButton } from '@/components/emergency/FloatingEmergencyButton'
-import { Icon } from '@/components/ui/Icon'
-import type { Journey, User } from '@/types/dashboard'
+import { PageLayout } from '../components/layout/PageLayout'
+import { UserCard } from '../components/dashboard/UserCard'
+import { QuickActionCard } from '../components/dashboard/QuickActionCard'
+import { JourneyItem } from '../components/dashboard/JourneyItem'
+import { ActiveJourneyStatus } from '../components/monitoring/ActiveJourneyStatus'
+import { FloatingEmergencyButton } from '../components/emergency/FloatingEmergencyButton'
+import { Icon } from '../components/ui/Icon'
+import type { Journey, User } from '../types/dashboard'
 
 const user: User = {
   name: 'Elara Vance',

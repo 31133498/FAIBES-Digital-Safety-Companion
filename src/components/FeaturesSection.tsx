@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
-import { FeatureCard } from '@/components/FeatureCard'
-import type { Feature } from '@/types'
+import { FeatureCard } from './FeatureCard'
+import type { Feature } from '../types'
 
 const features: Feature[] = [
   {

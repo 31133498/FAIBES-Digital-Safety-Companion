@@ -1,9 +1,9 @@
 import { motion } from 'framer-motion'
 import { useNavigate } from 'react-router-dom'
-import { HeroSection } from '@/components/HeroSection'
-import { FeaturesSection } from '@/components/FeaturesSection'
-import { Button } from '@/components/ui/Button'
-import { Logo } from '@/components/ui/Logo'
+import { HeroSection } from '../components/HeroSection'
+import { FeaturesSection } from '../components/FeaturesSection'
+import { Button } from '../components/ui/Button'
+import { Logo } from '../components/ui/Logo'
 
 /**
  * Landing page for FAIBES
